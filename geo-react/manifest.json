@@ -1,20 +1,23 @@
 {
-  "name": "geo-monitoring",
-  "label": "Geo React Dashboard newewe",
+  "name": "forest-monitoring",
+  "label": "Forest Monitoring",
   "type": "widget",
-  "description": "Full-page geology monitoring dashboard with ArcGIS map, region/district filters, charts and statistics.",
+  "description": "Forest monitoring dashboard.",
   "version": "1.0.0",
   "exbVersion": "1.14.0",
-  "author": "SpaceGeo",
+  "author": "SpaceEco",
   "icon": "icon.svg",
   "properties": {
     "hasSettingPage": true,
     "hasStyle": false
   },
   "dataSource": true,
-  "supportDataAction": false,
   "supportDataSource": true,
   "widgetProps": [
     "useDataSources"
-  ]
+  ],
+  "defaultSize": {
+    "width": 1920,
+    "height": 1080
+  }
 }
